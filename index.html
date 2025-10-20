@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id"> <!-- menggunakan bhs indonesia -->
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hara’s Hijab - Umi Maharani</title> <!-- tittle pada web browser -->
+  <link rel="icon" type="image/png" href="logo.jpg.png">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> <!-- untuk efek animasi web -->
+  <link rel="stylesheet" href="style.css" /> <!-- untuk desain halaman web -->
+</head>
+<body> <!-- awal dari isi web -->
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="header">
+  <nav>
+    <div class="brand">
+      <img src="logo.jpg.png" alt="Logo Umi Maharani" class="logo-img">
+      <h1 class="logo">MADE BY HARA</h1> <!-- menampilkan logo dan nama brand tsb pd web pd navbar -->
+    </div>
+    <ul class="nav-menu">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#proyek">Katalog Produk</a></li>
+      <li><a href="#media">Media Sosial</a></li> <!-- navigasi menu user dpt lgsgs menuju menu dg klik navigasi k hlmn trtntu menggunakan anchor link #id-->
+    </ul>
+  </nav>
+</header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="beranda" class="hero"> <!-- menampilkan slogan dan tombol ke katalog produk-->
+    <h2 data-aos="fade-right">FREE SHIPPING ALL OVER INDONESIA | EXCLUSIVE PRICE ONLY ON WEBSITE 🌸</h2>
+    <p data-aos="fade-left">ALL TYPES OF HIJAB AVAILABLES</p>
+    <p data-aos="fade-left">Stay comfy, stay you — in hijab</p>
+    <a href="#proyek" class="btn" data-aos="zoom-in" data-aos-delay="400">Lihat Katalog</a>
+  </section>
+  <!-- data aos digunakan untuk efek animasi aos (animate on scroll)-->
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="tentang" class="about" data-aos="fade-up">
+    <h2 data-aos="fade-right">Tentang Kami</h2>
+    <p data-aos="fade-left">
+      Hara’s Hijab by Umi Maharani menghadirkan koleksi hijab elegan, modern, 
+      dan nyaman digunakan sehari-hari. Kami berkomitmen menghadirkan produk berkualitas
+      dengan desain yang mengikuti tren muslimah masa kini.
+    </p>
+  </section>
+  <!--penjelasan profil singkat produk-->
+  <!--fade up efek animasi muncul dr bawah saat scroll-->
+
+<!-- ===== PEMAKAIAN HIJAB ===== -->
+<section id="testimoni" class="testimoni" data-aos="fade-up">
+  <h2 data-aos="fade-down">BEAUTY IN SERENITY</h2>
+  <p>ALL PRODUCTS ✨</p>
+  <!--judul dan deskripsi singkat bagian video-->
+
+  <div class="video-container">
+    <div class="video-card">
+      <video controls>
+        <source src="pashminasilkvideo.mp4" type="video/mp4">
+        Browser kamu tidak mendukung video.
+      </video>
+    </div>
+
+    <div class="video-card">
+      <video controls>
+        <source src="lozyhijabvideo.mp4" type="video/mp4">
+        Browser kamu tidak mendukung video.
+      </video>
+    </div>
+
+    <div class="video-card">
+      <video controls>
+        <source src="hijabinstanvideo.mp4" type="video/mp4">
+        Browser kamu tidak mendukung video.
+      </video>
+    </div>  
+  </div>
+</section>
+
+
+  <!-- ===== PROJECTS / KATALOG SECTION ===== -->
+  <section id="proyek" class="projects" data-aos="fade-up">
+    <h2 data-aos="fade-down">Katalog Produk</h2>
+    <div class="project-container">
+
+
+    <!-- PRODUK 1 -->
+    <div class="project-card" data-aos="zoom-in">
+      <div class="slider">
+        <div class="slides">
+            <img src="pashminasilkpremium.jpg" alt="Produk 1 - Tampak depan">
+            <img src="pashminasilkpremium2.jpg" alt="Produk 1 - Detail produk">
+            <img src="pashminasilk3.jpg" alt="Produk 1 - Detail Produk">
+            <img src="pashminasilkpremium4.jpg" alt="Produk 1 - Detail produk">
+        </div>
+        <button class="prev">&#10094;</button> <!--unicode-->
+        <button class="next">&#10095;</button>
+        </div>
+            <h3>Pashmina Silk Premium</h3>
+            <p class="harga">Rp.38.000</p>
+            <p>Tekstur lembut dan mengilap, nyaman dipakai sepanjang hari.</p>
+        </div>
+        <!--prev dan next dikendalikan js untuk menggeser gambar-->
+
+    <!-- PRODUK 2 -->
+        <div class="project-card" data-aos="zoom-in">
+            <div class="slider">
+                <div class="slides">
+                    <img src="lozyhibajsquare.jpg" alt="Produk 2 - Tampak depan">
+                    <img src="lozyhijabcatalog.jpg" alt="Produk 2 - Detail Motif">
+                    <img src="lozyhijab3.jpg" alt="Produk 2 - Detail produk">
+                    <img src="lozyhijab4.jpg" alt="Produk 2 - Detail produk">
+                </div>
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+            </div>
+            <h3>Square Hijab Classic</h3>
+            <p class="harga">Rp.26.000</p>
+            <p>Tampilan simple dan elegan, cocok untuk segala suasana.</p>
+      </div>
+
+    <!-- PRODUK 3 -->
+      <div class="project-card" data-aos="zoom-in">
+        <div class="slider">
+            <div class="slides">
+                <img src="hijabinstant.jpg" alt="Produk 3 - Tampak depan">
+                <img src="hijabinstant2.jpg" alt="Produk 3 - Detail produk">
+            </div>
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+        </div>
+        <h3>Instant Hijab Chic</h3>
+        <p class="harga">Rp.25.000</p>
+        <p>Praktis dan stylish, cocok untuk aktivitas padatmu.</p>
+      </div>
+
+     </div>
+    </section>
+</div>
+
+  <!-- ===== SOCIAL SECTION ===== -->
+<section id="media" class="social">
+  <h2>Media Sosial</h2>
+  <div class="social-links">
+    <!--bagian untuk menampilkan medsos yg terintegrasi dg link-->
+
+    <h3>
+      <img src="logoig.jpg" alt="Instagram" class="social-icon">
+      <a href="https://www.instagram.com/__madebyhara?utm_source=qr&igsh=a3VwNDU2NGdya29u"
+         target="_blank" 
+         class="social-link">
+        Instagram
+      </a>
+    </h3>
+    <!--target blank membuka link terbuka di tab baru-->
+
+    <h3>
+      <img src="logowa.jpg" alt="WhatsApp" class="social-icon">
+      <a href="https://wa.me/6281217531820"
+         target="_blank"
+         class="social-link">
+        WhatsApp
+      </a>
+    </h3>
+    <!--ikon dan link untuk chat langsung via whatsapp-->
+
+  </div>
+</section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+        <!--area untuk informasi tambahan-->
+        
+        <div class="footer-column">
+            <h3>Hara Project</h3>
+            <p>© 2025 Hara’s Hijab | Designed by Umi Maharani</p>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/__madebyhara?utm_source=qr&igsh=a3VwNDU2NGdya29u" target="_blank">
+                <i class="fab fa-instagram"></i>
+                </a>
+                <a href="">
+                    <i class="fas fa-shopping-bag"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h3>Customer Service</h3>
+            <p><strong>📞 0812-1753-1820</strong></p>
+            <p>Senin - Jumat: 09.00 - 19.00</p>
+        </div>
+    </div>
+</footer>
+<!--info kontak utk layanan dan jam operasional-->
+
+<!-- Tombol WhatsApp Melayang -->
+<a href="https://wa.me/6281217531820"
+   class="whatsapp-float"
+   target="_blank"
+   aria-label="Chat Whatsapp">
+  <img src="logowa.jpg" alt="WhatsApp" class="whatsapp-icon">
+</a>
+
+
+  <!-- Hubungkan ke file JavaScript -->
+  <script src="script.js"></script>
+  <!--koneksi ke js untuk fitur slider-->
+  <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+  AOS.init({
+    duration: 1000,  // durasi animasi dalam ms
+    once: false,     // animasi akan muncul lagi tiap discroll
+    offset: 120,     // jarak dari bawah viewport sebelum animasi mulai
+  });
+</script>
+<!--mengaktifkan library on scroll dg pengaturan durasi animasi 1 detik, animasi muncul tiap discroll, offset jrk elemen dr bwh lyr sblm animasi muulai-->
+
+</body>
+</html>
+<!--menutup seluruh isi halaman html-->
