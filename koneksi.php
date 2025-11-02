@@ -1,8 +1,8 @@
 <?php
 $host = "localhost";
-$dbname = "hara_project_UTSpmweb"; // nama database kamu
+$dbname = "hara_project_UTSpmweb"; 
 $user = "postgres";
-$pass = "12345678"; // password PostgreSQL kamu
+$pass = "12345678"; 
 
 try {
     $conn = new PDO("pgsql:host=$host;dbname=$dbname", $user, $pass);
